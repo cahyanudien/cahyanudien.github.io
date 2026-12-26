@@ -1,4 +1,6 @@
 import "../style.css";
+import coverUrl from "../../assets/ache-what-kind-of-life-is-this/cover.jpg";
+import { renderAuthorBio } from "../book-author.js";
 import { bookData } from "./data/book.js";
 import { schemaData } from "./data/schema.js";
 
@@ -31,7 +33,7 @@ document.querySelector("#app").innerHTML = `
       <div class="book-subtitle">${bookData.subtitle}</div>
       <div class="author-name">${bookData.author}</div>
 
-      <div class="cover-block-ache-1-en" title="Book cover"></div>
+      <img class="book-cover" src="${coverUrl}" alt="Book cover — ${bookData.title}: ${bookData.subtitle}" />
 
       <div class="pull-quote">“${bookData.pullQuote}”</div>
     </div>
@@ -51,23 +53,7 @@ document.querySelector("#app").innerHTML = `
     </div>
 
     <!-- author -->
-    <div class="author-snippet">
-      <div class="author-avatar"></div>
-      <div>
-        <p>
-          <strong>${bookData.authorBio.name}</strong> ${
-  bookData.authorBio.description
-}
-        </p>
-        <p style="font-size:0.85rem;margin-top:0.3rem">
-          <a href="${
-            bookData.authorBio.githubUrl
-          }" style="color:#1a1a1a" target="_blank" rel="noopener">
-            ${bookData.authorBio.githubHandle}
-          </a>
-        </p>
-      </div>
-    </div>
+    ${renderAuthorBio(bookData, "_blank")}
 
     <!-- intro -->
     <div class="intro-card">

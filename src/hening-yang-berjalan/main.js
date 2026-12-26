@@ -1,4 +1,6 @@
 import "../style.css";
+import coverUrl from "../../assets/hening-yang-berjalan/cover.jpg";
+import { renderAuthorBio } from "../book-author.js";
 import { bookData } from "./data/book.js";
 import { schemaData } from "./data/schema.js";
 
@@ -29,7 +31,7 @@ document.querySelector("#app").innerHTML = `
       <h1 class="book-title">${bookData.title}</h1>
       <div class="book-subtitle">${bookData.subtitle}</div>
       <div class="author-name">${bookData.author}</div>
-      <div class="cover-block-id" title="sampul buku"></div>
+      <img class="book-cover" src="${coverUrl}" alt="Sampul — ${bookData.title}" />
       <div class="pull-quote">“${bookData.pullQuote}”</div>
     </div>
 
@@ -48,21 +50,7 @@ document.querySelector("#app").innerHTML = `
     </div>
 
     <!-- author snippet -->
-    <div class="author-snippet">
-      <div class="author-avatar"></div>
-      <div>
-        <p>
-          <strong>${bookData.authorBio.name}</strong> ${
-  bookData.authorBio.description
-}
-        </p>
-        <p style="font-size: 0.85rem; margin-top: 0.3rem">
-          <a href="${bookData.authorBio.githubUrl}" style="color: #1a1a1a">${
-  bookData.authorBio.githubHandle
-}</a>
-        </p>
-      </div>
-    </div>
+    ${renderAuthorBio(bookData)}
 
     <!-- INTRO CARD -->
     <div class="intro-card">

@@ -1,3 +1,5 @@
+const coverUrl = "https://cahyanudien.github.io/assets/ache-hidup-seperti-apa-ini/cover.jpg";
+
 export const schemaData = [
   // ========================================================
   // WEBSITE
@@ -79,10 +81,9 @@ export const schemaData = [
     "@id":
       "https://www.cahyanudien.site/ache-hidup-seperti-apa-ini/#primaryimage",
 
-    url: "https://books.google.com/books/content?id=orPHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    url: coverUrl,
 
-    contentUrl:
-      "https://books.google.com/books/content?id=orPHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    contentUrl: coverUrl,
 
     caption: "ACHE: Hidup Seperti Apa Ini? by Cahyanudien Aziz Saputra",
   },
@@ -109,8 +110,7 @@ export const schemaData = [
 
     url: "https://www.cahyanudien.site/ache-hidup-seperti-apa-ini/",
 
-    image:
-      "https://books.google.com/books/content?id=orPHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    image: coverUrl,
 
     author: {
       "@type": "Person",

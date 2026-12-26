@@ -1,3 +1,5 @@
+const coverUrl = "https://cahyanudien.github.io/assets/stillness-that-walks/cover.jpg";
+
 export const schemaData = [
   // ========================================================
   // WEBPAGE
@@ -56,10 +58,9 @@ export const schemaData = [
 
     "@id": "https://www.cahyanudien.site/stillness-that-walks/#primaryimage",
 
-    url: "https://books.google.com/books/content?id=PhHGEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    url: coverUrl,
 
-    contentUrl:
-      "https://books.google.com/books/content?id=PhHGEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    contentUrl: coverUrl,
 
     caption: "Stillness That Walks by Cahyanudien Aziz Saputra",
   },
@@ -83,8 +84,7 @@ export const schemaData = [
 
     url: "https://www.cahyanudien.site/stillness-that-walks/",
 
-    image:
-      "https://books.google.com/books/content?id=PhHGEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    image: coverUrl,
 
     author: {
       "@type": "Person",

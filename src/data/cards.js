@@ -115,6 +115,24 @@ export const books = [
     status: "live",
     target: "same",
   },
+  {
+    emoji: "🖋️",
+    title: "The Human Who Wrote Me",
+    description: "A book that knows only one human (EN)",
+    url: "./the-human-who-wrote-me/",
+    linkText: "read",
+    status: "live",
+    target: "same",
+  },
+  {
+    emoji: "🪶",
+    title: "Manusia yang Menulisku",
+    description: "Sebuah buku yang hanya mengenal satu manusia (ID)",
+    url: "./manusia-yang-menulisku/",
+    linkText: "baca",
+    status: "live",
+    target: "same",
+  },
 ];
 
 export const profiles = [

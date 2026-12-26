@@ -1,3 +1,5 @@
+import { bookAuthor } from "../../data/book-author.js";
+
 export const bookData = {
   title: "ACHE",
   subtitle: "Hidup Seperti Apa Ini?",
@@ -12,11 +14,9 @@ export const bookData = {
   ],
 
   authorBio: {
-    name: "Cahyanudien Aziz Saputra",
-    description:
-      "seorang developer dan penulis yang membangun ekosistem digital sejak 2020. Di balik kode yang digunakan puluhan ribu orang, ia menulis cerita tentang hal-hal kecil yang sering luput diperhatikan. ACHE lahir dari ruang di antara logika dan keheningan — ketika hidup terasa berjalan, tetapi sedikit meleset dari rencana.",
-    githubHandle: "github/cahyanudien",
-    githubUrl: "https://github.com/cahyanudien",
+    ...bookAuthor.id,
+    bookNote:
+      "Melalui <em>ACHE: Hidup Seperti Apa Ini?</em>, ia melanjutkan eksplorasi tentang kehidupan biasa, kesalahan kecil, dan manusia yang tetap berjalan di tengah hal-hal yang tidak selalu berjalan sebagaimana mestinya.",
   },
 
   intro:

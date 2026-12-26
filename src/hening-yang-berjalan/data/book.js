@@ -1,3 +1,5 @@
+import { bookAuthor } from "../../data/book-author.js";
+
 export const bookData = {
   title: "Hening yang Berjalan",
   subtitle: "pesan dalam pesan",
@@ -13,11 +15,9 @@ export const bookData = {
   ],
 
   authorBio: {
-    name: "Cahyanudien",
-    description:
-      "menghabiskan malam-malamnya merangkai logika dalam bayang — membangun untuk ribuan orang tanpa terlihat. Buku ini adalah apa yang muncul ketika kode berhenti bersuara.",
-    githubHandle: "github/cahyanudien",
-    githubUrl: "https://github.com/cahyanudien",
+    ...bookAuthor.id,
+    bookNote:
+      '<strong>"Hening yang Berjalan"</strong> adalah karya debutnya—sebuah kumpulan puisi yang lahir ketika "kode berhenti bersuara." Melalui perspektif seorang pemikir teknis, Cahyanudien mengeksplorasi tema-tema kejujuran dalam diam, refleksi diri, dan perjalanan batin manusia modern. Ia tidak menulis sebagai seseorang yang telah sampai di tujuan, melainkan sebagai sesama pengelana yang masih terus berjalan.',
   },
 
   intro: `Hening Yang Berjalan adalah kumpulan puisi yang lahir dari ruang

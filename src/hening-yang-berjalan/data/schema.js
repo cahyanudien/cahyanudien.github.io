@@ -1,3 +1,5 @@
+const coverUrl = "https://cahyanudien.github.io/assets/hening-yang-berjalan/cover.jpg";
+
 export const schemaData = [
   // ========================================================
   // WEBPAGE
@@ -56,10 +58,9 @@ export const schemaData = [
 
     "@id": "https://www.cahyanudien.site/hening-yang-berjalan/#primaryimage",
 
-    url: "https://books.google.com/books/content?id=xOfFEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    url: coverUrl,
 
-    contentUrl:
-      "https://books.google.com/books/content?id=xOfFEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    contentUrl: coverUrl,
 
     caption: "Hening yang Berjalan by Cahyanudien Aziz Saputra",
   },
@@ -83,8 +84,7 @@ export const schemaData = [
 
     url: "https://www.cahyanudien.site/hening-yang-berjalan/",
 
-    image:
-      "https://books.google.com/books/content?id=xOfFEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    image: coverUrl,
 
     author: {
       "@type": "Person",

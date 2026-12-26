@@ -1,3 +1,5 @@
+import { bookAuthor } from "../../data/book-author.js";
+
 export const bookData = {
   title: "Stillness That Walks",
   subtitle: "message within message",
@@ -13,11 +15,9 @@ export const bookData = {
   ],
 
   authorBio: {
-    name: "Cahyanudien",
-    description:
-      "spends his nights weaving logic in the shadows — building for thousands while remaining unseen. This book is what surfaces when the code falls silent.",
-    githubHandle: "github/cahyanudien",
-    githubUrl: "https://github.com/cahyanudien",
+    ...bookAuthor.en,
+    bookNote:
+      "<strong>“Stillness That Walks”</strong> is his debut work, a collection of poems born when “the code fell silent.” Through the eyes of a technical thinker, Cahyanudien explores honesty in silence, self-reflection, and the inner journey of modern life. He writes as a fellow traveler still making his way toward his destination.",
   },
 
   intro: `Silence That Walks is a collection of poems born from a quiet space —

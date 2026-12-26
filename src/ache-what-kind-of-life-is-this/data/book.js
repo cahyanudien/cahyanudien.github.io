@@ -1,3 +1,5 @@
+import { bookAuthor } from "../../data/book-author.js";
+
 export const bookData = {
   title: "ACHE",
   subtitle: "What Kind of Life Is This?",
@@ -12,11 +14,9 @@ export const bookData = {
   ],
 
   authorBio: {
-    name: "Cahyanudien Aziz Saputra",
-    description:
-      "a developer and author building digital ecosystems since 2020. Behind code used by tens of thousands of people, he writes stories about the small things that often go unnoticed. ACHE was born in the space between logic and silence — when life keeps moving, yet feels slightly off from the plan.",
-    githubHandle: "github/cahyanudien",
-    githubUrl: "https://github.com/cahyanudien",
+    ...bookAuthor.en,
+    bookNote:
+      "Through <em>ACHE: What Kind of Life Is This?</em>, he continues his exploration of ordinary life, small mistakes, and people who keep going when things don’t always go as they should.",
   },
 
   intro:

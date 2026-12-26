@@ -74,4 +74,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cahyanudien.site/ache-what-kind-of-life-is-this/" />
   </url>
 
+  <url>
+    <loc>https://cahyanudien.site/the-human-who-wrote-me/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cahyanudien.site/the-human-who-wrote-me/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://cahyanudien.site/manusia-yang-menulisku/" />
+  </url>
+
+  <url>
+    <loc>https://cahyanudien.site/manusia-yang-menulisku/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cahyanudien.site/the-human-who-wrote-me/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://cahyanudien.site/manusia-yang-menulisku/" />
+  </url>
+
 </urlset>

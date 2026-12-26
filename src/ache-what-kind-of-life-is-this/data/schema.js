@@ -1,3 +1,5 @@
+const coverUrl = "https://cahyanudien.github.io/assets/ache-what-kind-of-life-is-this/cover.jpg";
+
 export const schemaData = [
   // ========================================================
   // WEBPAGE
@@ -62,10 +64,9 @@ export const schemaData = [
     "@id":
       "https://www.cahyanudien.site/ache-what-kind-of-life-is-this/#primaryimage",
 
-    url: "https://books.google.com/books/content?id=9dTHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    url: coverUrl,
 
-    contentUrl:
-      "https://books.google.com/books/content?id=9dTHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    contentUrl: coverUrl,
 
     caption: "ACHE: What Kind of Life Is This? by Cahyanudien Aziz Saputra",
   },
@@ -92,8 +93,7 @@ export const schemaData = [
 
     url: "https://www.cahyanudien.site/ache-what-kind-of-life-is-this/",
 
-    image:
-      "https://books.google.com/books/content?id=9dTHEQAAQBAJ&printsec=frontcover&img=1&zoom=1",
+    image: coverUrl,
 
     author: {
       "@type": "Person",

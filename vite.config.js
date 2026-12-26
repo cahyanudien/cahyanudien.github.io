@@ -17,7 +17,15 @@ export default defineConfig({
           "ache-what-kind-of-life-is-this/index.html"
         ),
         ache_id: resolve(__dirname, "ache-hidup-seperti-apa-ini/index.html"),
+        human_id: resolve(__dirname, "manusia-yang-menulisku/index.html"),
+        human_en: resolve(__dirname, "the-human-who-wrote-me/index.html"),
         cahyanudien: resolve(__dirname, "cahyanudien-aziz-saputra/index.html"),
+      },
+      output: {
+        assetFileNames: ({ originalFileNames }) =>
+          // Keep the public cover URLs used by Open Graph and JSON-LD.
+          originalFileNames.find((name) => /^assets\/[^/]+\/cover\.jpg$/.test(name)) ??
+          "assets/[name]-[hash].[ext]",
       },
     },
   },

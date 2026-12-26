@@ -25,6 +25,14 @@
       "destination": "/ache-hidup-seperti-apa-ini/index.html"
     },
     {
+      "source": "/manusia-yang-menulisku/(.*)",
+      "destination": "/manusia-yang-menulisku/index.html"
+    },
+    {
+      "source": "/the-human-who-wrote-me/(.*)",
+      "destination": "/the-human-who-wrote-me/index.html"
+    },
+    {
       "source": "/cahyanudien-aziz-saputra/(.*)",
       "destination": "/cahyanudien-aziz-saputra/index.html"
     },
